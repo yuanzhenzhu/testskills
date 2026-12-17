@@ -27,8 +27,6 @@ export function BarraPrototipo() {
         ))}
       </div>
       <p className="barra-guia" aria-live="polite">{guia(l.unidad.estado, l.rol)}</p>
-      <label><input type="checkbox" checked={l.marcarNuevo} onChange={(e) => l.setMarcarNuevo(e.target.checked)} />Marcar lo nuevo</label>
-      <label><input type="checkbox" checked={l.simularFallo} onChange={(e) => l.setSimularFallo(e.target.checked)} />Simular fallo de subida</label>
       <button type="button" className="boton boton-text" onClick={l.reiniciar}>Volver a empezar</button>
     </aside>
   );

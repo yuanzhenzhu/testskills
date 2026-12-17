@@ -12,12 +12,8 @@ interface Contexto {
   historico: FilaHistorico[];
   aviso: string | null;
   avisar: (texto: string | null) => void;
-  simularFallo: boolean;
-  setSimularFallo: (v: boolean) => void;
-  marcarNuevo: boolean;
-  setMarcarNuevo: (v: boolean) => void;
-  /** Sube los PDF (simulado) y cambia el estado. Si la subida falla, el estado no cambia. */
-  confirmarTrabajos: (l: Lectura, documentos: Documento[]) => Promise<boolean>;
+  /** Sube los PDF (simulado) y cambia el estado. */
+  confirmarTrabajos: (l: Lectura, documentos: Documento[]) => Promise<void>;
   aceptarTrabajos: (l: Lectura) => Promise<void>;
   reiniciar: () => void;
 }
@@ -30,8 +26,6 @@ export function LogbookProvider({ children }: { children: ReactNode }) {
   const [unidad, setUnidad] = useState(datos.unidad);
   const [historico, setHistorico] = useState(datos.historico);
   const [aviso, avisar] = useState<string | null>(null);
-  const [simularFallo, setSimularFallo] = useState(false);
-  const [marcarNuevo, setMarcarNuevo] = useState(false);
 
   const cambiarEstado = useCallback(
     (estado: EstadoUnidad, l: Lectura, documentos: Documento[]) => {
@@ -47,15 +41,10 @@ export function LogbookProvider({ children }: { children: ReactNode }) {
 
   const valor = useMemo<Contexto>(
     () => ({
-      rol, setRol, unidad, historico, aviso, avisar, simularFallo, setSimularFallo, marcarNuevo, setMarcarNuevo,
+      rol, setRol, unidad, historico, aviso, avisar,
       async confirmarTrabajos(l, documentos) {
         await esperar(documentos.length ? 1600 : 500);
-        if (simularFallo && documentos.length) {
-          setSimularFallo(false); // el reintento funciona
-          return false;
-        }
         cambiarEstado("trabajos_ecm_completados", l, documentos);
-        return true;
       },
       async aceptarTrabajos(l) {
         await esperar(500);
@@ -65,11 +54,10 @@ export function LogbookProvider({ children }: { children: ReactNode }) {
         setRol("mantenedor");
         setUnidad(datos.unidad);
         setHistorico(datos.historico);
-        setSimularFallo(false);
         avisar(null);
       },
     }),
-    [rol, unidad, historico, aviso, simularFallo, marcarNuevo, cambiarEstado],
+    [rol, unidad, historico, aviso, cambiarEstado],
   );
 
   return <LogbookContext.Provider value={valor}>{children}</LogbookContext.Provider>;

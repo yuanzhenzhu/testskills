@@ -4,7 +4,6 @@ import { useState } from "react";
 import { aBorrador, aLectura, CamposLectura, validar, type ErroresLectura } from "@/components/CamposLectura";
 import { Dialogo } from "@/components/Dialogo";
 import { ListaDocumentos } from "@/components/ListaDocumentos";
-import { Origen } from "@/components/Origen";
 import { ResumenLectura } from "@/components/ResumenLectura";
 import { useLogbook } from "@/lib/logbook";
 
@@ -31,8 +30,8 @@ export function DialogoAceptarTrabajos({ onCerrar }: { onCerrar: () => void }) {
         </>}
       >
         <p>Acabas de recibir la transferencia por parte del mantenedor.</p>
-        <section className="bloque nuevo">
-          <h3 className="lm-title-small">Documentación de los trabajos<Origen tipo="Pedido" /></h3>
+        <section className="bloque">
+          <h3 className="lm-title-small">Documentación de los trabajos</h3>
           {documentos.length ? <ListaDocumentos documentos={documentos} enlace /> : <p>El mantenedor no ha adjuntado documentos</p>}
         </section>
         <p>Cambiar estado de <strong>UT {unidad.id}</strong></p>

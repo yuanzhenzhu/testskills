@@ -14,8 +14,6 @@ button { cursor: pointer; }
 /* Barra del prototipo: fuera de la interfaz del producto */
 .barra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 8px 24px; background: var(--lm-pale-1-light); border-bottom: 1px dashed var(--lm-warning); }
 .barra-guia { flex: 1 1 280px; }
-.barra label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
-.barra input { accent-color: var(--lm-sys-primary); width: 18px; height: 18px; margin: 0; }
 .segmentos { display: flex; border: 1px solid var(--lm-sys-outline); border-radius: var(--lm-corner-full); overflow: hidden; background: var(--lm-sys-background); }
 .segmentos button { border: 0; background: none; padding: 6px 16px; font-weight: 500; }
 .segmentos button + button { border-left: 1px solid var(--lm-sys-outline); }
@@ -86,7 +84,6 @@ dialog[open] { display: flex; flex-direction: column; }
 .resumen { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin: 0; }
 .resumen dt { color: var(--lm-sys-on-surface-variant); }
 .resumen dd { margin: 0; font-weight: 500; }
-.banner { display: flex; gap: 12px; padding: 12px 16px; border-radius: var(--lm-corner-30); background: var(--lm-danger-container); color: var(--lm-on-danger-container); }
 
 /* Documentos */
 .bloque { display: grid; gap: 8px; min-width: 0; }
@@ -109,11 +106,6 @@ td .documento .ayuda { padding: 0; }
 /* Aviso */
 .snackbar { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 16px; width: max-content; max-width: calc(100vw - 32px); border-radius: var(--lm-corner-20); background: var(--lm-sys-inverse-surface); color: var(--lm-sys-inverse-on-surface); box-shadow: var(--lm-elevation-3); }
 .snackbar .boton-icono { color: inherit; }
-
-/* Marcas de revisión */
-.origen { display: none; }
-[data-marcar="true"] .origen { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: var(--lm-corner-20); background: var(--lm-pale-1); color: var(--lm-sys-on-surface); font: 500 12px/20px var(--lm-font-family); letter-spacing: 0; text-transform: none; white-space: nowrap; }
-[data-marcar="true"] .nuevo { outline: 2px dashed var(--lm-warning); outline-offset: 4px; border-radius: var(--lm-corner-20); }
 
 @media (max-width: 800px) {
   .navbar { flex-wrap: wrap; gap: 8px 16px; padding: 8px 16px; }

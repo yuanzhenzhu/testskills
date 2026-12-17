@@ -3,7 +3,6 @@
 import { useRef, useState } from "react";
 import { Icono } from "@/components/Icono";
 import { ListaDocumentos } from "@/components/ListaDocumentos";
-import { Origen } from "@/components/Origen";
 import { datos } from "@/lib/datos";
 import type { Documento } from "@/types/logbook";
 
@@ -35,8 +34,8 @@ export function Uploader({ documentos, onCambio }: Props) {
   }
 
   return (
-    <section className="bloque nuevo" aria-label="Documentación de los trabajos">
-      <h3 className="lm-title-small">Documentación de los trabajos (opcional)<Origen tipo="Pedido" /></h3>
+    <section className="bloque" aria-label="Documentación de los trabajos">
+      <h3 className="lm-title-small">Documentación de los trabajos (opcional)</h3>
       <div
         className="soltar"
         data-encima={encima}
@@ -47,7 +46,7 @@ export function Uploader({ documentos, onCambio }: Props) {
         <Icono nombre="file_upload" />
         <div>
           <p>Arrastra aquí los PDF o selecciónalos</p>
-          <p className="ayuda">Hasta {maxArchivos} archivos PDF de {maxMb} MB cada uno<Origen tipo="Propuesta" /></p>
+          <p className="ayuda">Hasta {maxArchivos} archivos PDF de {maxMb} MB cada uno</p>
         </div>
         <button type="button" className="boton boton-outlined" disabled={lleno} onClick={() => input.current?.click()}>Seleccionar</button>
         <input

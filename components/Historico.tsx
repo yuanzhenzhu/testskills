@@ -3,7 +3,6 @@
 import { EtiquetaEstado } from "@/components/Etiqueta";
 import { Icono } from "@/components/Icono";
 import { ListaDocumentos } from "@/components/ListaDocumentos";
-import { Origen } from "@/components/Origen";
 import { fechaTexto, numero } from "@/lib/formato";
 import { useLogbook } from "@/lib/logbook";
 
@@ -22,7 +21,7 @@ export function Historico() {
             <thead>
               <tr>
                 <th>UT</th><th>Responsabilidad</th><th>Usuario</th><th>Declaración de retorno al servicio</th>
-                <th>Documentos de trabajos<Origen tipo="Pedido" /></th><th>Ubicación</th>
+                <th>Documentos de trabajos</th><th>Ubicación</th>
                 <th className="num">Contador de energía (kWh)</th><th className="num">Kilometraje (km)</th><th>Fecha modificación</th>
               </tr>
             </thead>
