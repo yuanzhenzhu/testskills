@@ -1,0 +1,28 @@
+{
+  "unidad": { "id": "402007", "ubicacion": "Taller Norte", "energiaKwh": 184230, "kilometraje": 412865, "estado": "trabajos_ecm" },
+  "usuarios": {
+    "mantenedor": { "nombre": "Marta Iriarte", "rol": "Mantenedor" },
+    "operador": { "nombre": "Jon Salaberri", "rol": "Operador" }
+  },
+  "ubicaciones": ["Taller Norte", "Taller Sur", "Cochera Central", "Estación Puerto", "Estación Vega"],
+  "limites": { "maxArchivos": 5, "maxMb": 10 },
+  "ordenes": [
+    { "id": "20418832", "informacion": "Cabina — Pantalla de conducción — Fallo intermitente", "coche": "C1", "estado": "En curso", "fecha": "2026-12-15T08:12:40" },
+    { "id": "20418790", "informacion": "Bogie — Freno — Ruido al frenar", "coche": "C2", "estado": "En curso", "fecha": "2026-12-14T17:45:03" },
+    { "id": "20418655", "informacion": "Puertas — Puerta 4 izquierda — Cierre lento", "coche": "C3", "estado": "Emitido", "fecha": "2026-12-12T06:58:21" },
+    { "id": "20417904", "informacion": "Climatización — Unidad de techo — No enfría de forma uniforme en la zona de asientos próxima al pasillo de intercomunicación", "coche": "C2", "estado": "Emitido", "fecha": "2026-12-03T11:20:09" },
+    { "id": "20417311", "informacion": "Iluminación — Luz de lectura — No enciende", "coche": "C4", "estado": "Emitido", "fecha": "2026-11-26T19:04:55" }
+  ],
+  "historico": [
+    { "id": "h8", "unidad": "402007", "estado": "trabajos_ecm", "usuario": "Jon Salaberri", "ubicacion": "Taller Norte", "energiaKwh": 184230, "kilometraje": 412865, "fecha": "2026-12-16T07:30:12", "documentos": [] },
+    { "id": "h7", "unidad": "402011", "estado": "eof", "usuario": "Nerea Olabe", "ubicacion": "Cochera Central", "energiaKwh": 201774, "kilometraje": 455310, "fecha": "2026-12-11T15:22:47", "documentos": [] },
+    { "id": "h6", "unidad": "402011", "estado": "trabajos_ecm_completados", "usuario": "Marta Iriarte", "ubicacion": "Cochera Central", "energiaKwh": 201774, "kilometraje": 455310, "fecha": "2026-12-11T14:05:30", "documentos": [
+      { "nombre": "Informe_trabajos_402011.pdf", "tamanoBytes": 1258291, "url": "/documentos/Informe_trabajos_402011.pdf" },
+      { "nombre": "Verificacion_frenos_402011_coche_C2_revision_final_firmada.pdf", "tamanoBytes": 3460300, "url": "/documentos/Verificacion_frenos_402011.pdf" }
+    ] },
+    { "id": "h5", "unidad": "402011", "estado": "trabajos_ecm", "usuario": "Nerea Olabe", "ubicacion": "Cochera Central", "energiaKwh": 201760, "kilometraje": 455302, "fecha": "2026-12-10T06:48:02", "documentos": [] },
+    { "id": "h4", "unidad": "402003", "estado": "eof", "usuario": "Jon Salaberri", "ubicacion": "Taller Sur", "energiaKwh": 176908, "kilometraje": 398127, "fecha": "2026-12-04T18:11:36", "documentos": [] },
+    { "id": "h3", "unidad": "402003", "estado": "trabajos_ecm_completados", "usuario": "Iker Zabalza", "ubicacion": "Taller Sur", "energiaKwh": 176908, "kilometraje": 398127, "fecha": "2026-12-04T16:40:18", "documentos": [] },
+    { "id": "h2", "unidad": "402003", "estado": "trabajos_ecm", "usuario": "Jon Salaberri", "ubicacion": "Taller Sur", "energiaKwh": 176895, "kilometraje": 398119, "fecha": "2026-12-03T07:15:54", "documentos": [] }
+  ]
+}

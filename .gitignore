@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# contexto interno: no subir (repositorio publico)
+/docs/
+/CLAUDE.md
